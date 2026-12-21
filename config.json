@@ -1,0 +1,34 @@
+{
+  "appName": {
+    "en": "Lumina",
+    "zh": "琉光"
+  },
+  "tagline": {
+    "en": "Your AI Storyteller",
+    "zh": "你的專屬AI故事"
+  },
+  "theme": {
+    "background": "#0f0f0f",
+    "cardBackground": "#1a1a1a",
+    "textColor": "#eeeeee",
+    "secondaryText": "#888888",
+    "accent": "#3a3a5a",
+    "navBackground": "rgba(30,30,30,0.95)"
+  },
+  "bottomNav": [
+    { "id": "home", "label": { "en": "Home", "zh": "首頁" } },
+    { "id": "explore", "label": { "en": "Explore", "zh": "探索" } },
+    { "id": "chats", "label": { "en": "Chats", "zh": "訊息" } },
+    { "id": "my", "label": { "en": "My", "zh": "我的" } }
+  ],
+  "sections": [
+    { "id": "continue", "title": { "en": "Continue", "zh": "繼續遊玩" } },
+    { "id": "more", "title": { "en": "More Stories", "zh": "更多故事" } }
+  ],
+  "features": {
+    "showAds": true,
+    "dailyCheckInHearts": 20,
+    "adHeartsPerView": 10,
+    "maxDailyAds": 6
+  }
+}
